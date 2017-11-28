@@ -24,7 +24,7 @@ Les modifications sur le code sont visibles après actualisation (un simple F5 s
 
 # Serveur : 
 - Installer [Composer](https://getcomposer.org/) (gestionnaire de dépendance PHP)
-
+- Paramétrer les informations de connexion dans votre parameters.yml (du dossier *config*)
 - Dans le folder *serv* du repo 
 ```
 composer install
