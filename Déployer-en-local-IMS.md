@@ -1,9 +1,3 @@
-# Pré-requis Client / Serveur :
-- Un serveur local (Apache, si Nginx prenez soin de faire le vHost associé)
-- Une base de données MySQL
-- PHP >= 7.0 (opcache non requis mais recommandé)
-- Polymer-CLI pour servir le client : [Polymer docs](https://www.polymer-project.org/2.0/docs/tools/polymer-cli)
-
 # Client :
 - On installe le cli :
 
@@ -29,4 +23,25 @@ polymer serve
 Les modifications sur le code sont visibles après actualisation (un simple F5 suffit) une fois le polymer serve lancé
 
 # Serveur : 
+- Installer [Composer](https://getcomposer.org/) (gestionnaire de dépendance PHP)
 
+- Dans le folder *serv* du repo 
+```
+composer install
+```
+
+- On créé la base de données (qui génère en même temps les modèles etc etc, la magie réside dans le app.php)
+```
+php bin/console db
+```
+En cas de soucis, vérifiez les permissions des fichiers et l'utilisateur / groupe de votre serveur web (particulièrement sur Linux/Mac)
+
+- Pour créer un utilisateur :
+```
+php bin/console user:create
+```
+
+- Pour créer un troll : (username: troll, password: cavernes)
+```
+php bin/console troll:create
+```
