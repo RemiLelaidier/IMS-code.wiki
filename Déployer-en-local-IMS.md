@@ -1,4 +1,5 @@
 # Client :
+- On installe [NPM](https://www.npmjs.com/get-npm)
 - On installe le cli :
 
 ```
