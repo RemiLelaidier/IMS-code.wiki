@@ -1,4 +1,4 @@
-# Pré-requis :
+# Pré-requis Client / Serveur :
 - Un serveur local (Apache, si Nginx prenez soin de faire le vHost associé)
 - Une base de données MySQL
 - PHP >= 7.0 (opcache non requis mais recommandé)
@@ -27,3 +27,6 @@ polymer serve
 ```
 
 Les modifications sur le code sont visibles après actualisation (un simple F5 suffit) une fois le polymer serve lancé
+
+# Serveur : 
+
